@@ -132,7 +132,7 @@ jobs:
     name: Build Firmware
     needs:
       - info
-    uses: esphome/workflows/.github/workflows/build.yml@b2c0cffae477d81175c67e6a44651a9bc2b49f6f  # 2026.11.0
+    uses: esphome/workflows/.github/workflows/build.yml@6e7c96fd2dbf04dda9061c35bfdd9754adc57bbb  # 2026.11.2
     with:
       files: |
         multi-sensor-pkga-none-esp32-s3.factory.yaml
